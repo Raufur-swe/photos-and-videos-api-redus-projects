@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchPhotos, fetchvideo } from '../api/mediaApi'
-import { setError, setLoading, setResults } from '../redux/searchSlice'
+import { setError, setLoading, setResults } from '../redux/features/searchSlice'
 import ResultCard from './ResultCard'
 
 const ResultGrid = () => {
